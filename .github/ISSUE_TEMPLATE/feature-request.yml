@@ -36,7 +36,8 @@ body:
     id: proposal
     attributes:
       label: Describe your proposal
-      description: Improvement or new functionality to be added
+      description: Improvement or new functionality to be added. |
+                   Please include screenshots whenever possible.
       placeholder: Describe your proposal
     validations:
       required: true
