@@ -8,7 +8,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please provide all required information so the issue can be investigated efficiently. |
+        Provide all required information so the issue can be investigated efficiently.
+        Include screenshots whenever possible.
         Please use English for all questions and answers; Copilot or one of the many online translation tools can assist you with the translation.
 
   - type: input
