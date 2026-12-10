@@ -8,7 +8,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please provide all required information so the issue can be investigated efficiently.
+        Please provide all required information so the issue can be investigated efficiently. |
+        Please use English for all questions and answers; Copilot or one of the many online translation tools can assist you with the translation.
 
   - type: input
     id: extension-version
@@ -33,14 +34,14 @@ body:
       required: true
 
   - type: dropdown
-    id: copilot-url
+    id: copilot-type
     attributes:
-      label: Copilot URL
+      label: Copilot Type
       description: Select all Copilot types where the issue occurred
       multiple: true
       options:
-        - m365 Copilot (https://m365.cloud.microsoft)
-        - MS Copilot (https://copilot.com, https://copilot.cloud.microsoft, https://copilot.microsoft.com)
+        - m365 Copilot
+        - MS Copilot
     validations:
       required: true
 
