@@ -8,7 +8,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please provide sufficient details so the request can be evaluated. |
+        Please provide sufficient details so the request can be evaluated.
         Please use English for all questions and answers; Copilot or one of the many online translation tools can assist you with the translation.
 
   - type: input
@@ -36,7 +36,7 @@ body:
     id: proposal
     attributes:
       label: Describe your proposal
-      description: Improvement or new functionality to be added. |
+      description: Improvement or new functionality to be added.
                    Please include screenshots whenever possible.
       placeholder: Describe your proposal
     validations:
